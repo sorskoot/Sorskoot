@@ -19,17 +19,20 @@ LOADING NEURAL AUGMENTS ............. [ OK ]
 
 ## `// SYS.INFO`
 
-```text
-┌──[ SUBJECT FILE // SORSKOOT ]─────────────────────────┐
-│ CLASS ........ netrunner / full-stack .NET engineer   │
-│ UPTIME ....... 25+ yrs in the grid                    │
-│ AUGMENTS ..... AI agents, LLM toolchains, automation  │
-│ SIDE OPS ..... gamedev, XR & 3D, bluetooth + LEDs     │
-│ HISTORY ...... sr. dev, tech lead, MS MVP (MR) - 2025 │
-│ STATUS ....... ONLINE - operating outside the system  │
-│ THREAT LVL ... [########--] HIGH                      │
-└───────────────────────────────────────────────────────┘
-```
+<table>
+  <tr><th align="left"><code>[ SUBJECT FILE // SORSKOOT ]</code></th></tr>
+  <tr><td>
+<pre>
+CLASS ........ netrunner / full-stack .NET engineer
+UPTIME ....... 25+ yrs in the grid
+AUGMENTS ..... AI agents, LLM toolchains, automation
+SIDE OPS ..... gamedev, XR & 3D, bluetooth + LEDs
+HISTORY ...... sr. dev, tech lead, MS MVP (MR) - 2025
+STATUS ....... ONLINE - operating outside the system
+THREAT LVL ... [########--] HIGH
+</pre>
+  </td></tr>
+</table>
 
 > *Corporate systems were built to be obeyed. Sorskoot builds tools that make them disobey.*
 
