@@ -66,7 +66,6 @@ Intel leaks regularly through [the blog](https://timmykokke.com) and the [YouTub
 
 **`// secondary`**
 
-[![Wonderland Engine](https://img.shields.io/badge/Wonderland_Engine-0d0221?style=for-the-badge&logoColor=00fff9)](https://wonderlandengine.com)
 ![Three.js](https://img.shields.io/badge/Three.js-0d0221?style=for-the-badge&logo=three.js&logoColor=ff00ff)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d0221?style=for-the-badge&logo=javascript&logoColor=00fff9)
 ![React](https://img.shields.io/badge/React-0d0221?style=for-the-badge&logo=react&logoColor=ff00ff)
@@ -74,6 +73,8 @@ Intel leaks regularly through [the blog](https://timmykokke.com) and the [YouTub
 ![Node.js](https://img.shields.io/badge/Node.js-0d0221?style=for-the-badge&logo=node.js&logoColor=ff00ff)
 ![Bluetooth](https://img.shields.io/badge/Bluetooth_+_LEDs-0d0221?style=for-the-badge&logo=bluetooth&logoColor=00fff9)
 ![VS Code](https://img.shields.io/badge/VS_Code-0d0221?style=for-the-badge&logo=gitbook&logoColor=ff00ff)
+![Blender](https://img.shields.io/badge/Blender-0d0221?style=for-the-badge&logo=blender&logoColor=00fff9)
+![Photoshop](https://img.shields.io/badge/Photoshop-0d0221?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmYwMGZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMiIgeT0iMTYuNSIgZm9udC1mYW1pbHk9IkFyaWFsLEhlbHZldGljYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmMDBmZiI+UHM8L3RleHQ+PC9zdmc+)
 
 ## `> netstat --self`
 
