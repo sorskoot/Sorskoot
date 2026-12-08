@@ -38,7 +38,7 @@ THREAT LVL ... [########--] HIGH
 
 Subject is a cyberpunk and hacker inspired dev who has been jacked into code for over 30 years. Current operations: **AI-driven development** and **full-stack .NET engineering**, with gamedev running as a background process. Known to build things, deploy AI agents, automate the boring tasks out of existence, and run experiments on what happens when humans and machines work *together* to make things work. XR and 3D remain in the arsenal, but the primary target has shifted to **AI for software development**.
 
-Not just another developer feeding the corporate machine — a *hacker* at heart. Breaks things. Bends APIs. Finds the exploit nobody was looking for. Makes technology do what it was never designed to do — whether that's AI-powered tooling, .NET backends, or hijacking bluetooth to drive LEDs.
+Not just another developer feeding the corporate machine. A *hacker* at heart. Breaks things. Bends APIs. Finds the exploit nobody was looking for. Makes technology do what it was never designed to do, whether that's AI-powered tooling, .NET backends, or hijacking bluetooth to drive LEDs.
 
 Intel leaks regularly through [the blog](https://timmykokke.com) and the [YouTube feed](https://youtube.com/c/sorskoot).
 
@@ -101,7 +101,7 @@ Intel leaks regularly through [the blog](https://timmykokke.com) and the [YouTub
 ---
 
 ```text
-[ CONNECTION TERMINATED ]  —  HACK THE PLANET.
+[ CONNECTION TERMINATED ] :: HACK THE PLANET.
 ```
 
 <p align="center">
