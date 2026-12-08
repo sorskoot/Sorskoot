@@ -78,8 +78,7 @@ Intel leaks regularly through [the blog](https://timmykokke.com) and the [YouTub
 ## `> netstat --self`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sorskoot&theme=radical&hide_border=true&bg_color=0d0221&count_private=true&show_icons=true" height="165" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorskoot&theme=radical&hide_border=true&bg_color=0d0221&layout=compact&exclude_repo=GameDevTVJam2023" height="165" alt="top langs" />
+  <img src="https://streak-stats.demolab.com?user=sorskoot&theme=radical&hide_border=true&background=0d0221&ring=ff00ff&fire=00fff9&currStreakLabel=00fff9" alt="GitHub streak stats" />
 </p>
 
 <p align="center">
@@ -105,8 +104,7 @@ Intel leaks regularly through [the blog](https://timmykokke.com) and the [YouTub
 ```
 
 <p align="center">
-  <sub>INTRUSIONS DETECTED:</sub><br/>
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=sorskoot&icon=2&color=11" alt="visitor count" /></a>
+  <img src="https://komarev.com/ghpvc/?username=sorskoot&label=INTRUSIONS%20DETECTED&color=ff00ff&style=for-the-badge&labelColor=0d0221" alt="profile views" />
 </p>
 
 <p align="center">
