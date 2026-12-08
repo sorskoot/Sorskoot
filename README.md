@@ -25,9 +25,9 @@ LOADING NEURAL AUGMENTS ............. [ OK ]
 │ UPTIME ....... 25+ yrs in the grid                    │
 │ AUGMENTS ..... AI agents, LLM toolchains, automation  │
 │ SIDE OPS ..... gamedev, XR & 3D, bluetooth + LEDs     │
-│ HISTORY ...... sr. dev, tech lead, MS MVP (MR) → 2025 │
-│ STATUS ....... ONLINE — operating outside the system  │
-│ THREAT LVL ... ████████░░ HIGH                        │
+│ HISTORY ...... sr. dev, tech lead, MS MVP (MR) - 2025 │
+│ STATUS ....... ONLINE - operating outside the system  │
+│ THREAT LVL ... [########--] HIGH                      │
 └───────────────────────────────────────────────────────┘
 ```
 
@@ -41,7 +41,7 @@ Intel leaks regularly through [the blog](https://timmykokke.com) and the [YouTub
 
 ## `> ./uplink --channels`
 
-[![YouTube](https://img.shields.io/youtube/channel/subscribers/UCce5_8Mm8ioo7PKPsTP93zQ?style=for-the-badge&logo=YouTube&logoColor=ff00ff&label=YouTube&labelColor=0d0221&color=ff00ff)](https://youtube.com/c/sorskoot)
+[![YouTube](https://img.shields.io/badge/YouTube-0d0221?style=for-the-badge&logo=YouTube&logoColor=ff00ff)](https://youtube.com/c/sorskoot)
 [![Twitch](https://img.shields.io/badge/Twitch-0d0221?style=for-the-badge&logo=Twitch&logoColor=00fff9)](https://twitch.tv/sorskoot)
 [![Discord](https://img.shields.io/badge/Discord-0d0221?style=for-the-badge&logo=discord&logoColor=ff00ff)](https://discord.gg/webxr)
 [![X](https://img.shields.io/badge/X-0d0221?style=for-the-badge&logo=X&logoColor=00fff9)](https://twitter.com/sorskoot)
